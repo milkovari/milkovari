@@ -42,7 +42,7 @@ More projects will be added as I continue learning and building.
 
 ## Connect With Me
 
-- LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/vekony-istvan-norbert)
+- LinkedIn: [István Norbert Vékony](https://www.linkedin.com/in/vekony-istvan-norbert)
 - GitHub: [milkovari](https://github.com/milkovari)
 
 ---
