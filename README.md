@@ -1,16 +1,50 @@
-## Hi there 👋
+# Hi, I'm István Norbert Vékony
 
-<!--
-**milkovari/milkovari** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### IT Infrastructure & Networking | Linux | Python | SQL | Web Development
 
-Here are some ideas to get you started:
+I'm an aspiring IT professional with a background in IT networking and system administration.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm currently developing my skills across IT infrastructure, networking, Linux administration, Python programming, and database fundamentals.
+
+My goal is to build a career combining IT infrastructure and software development, with a particular interest in networking, Linux systems, automation, and practical software solutions.
+
+## Areas of Interest
+
+- **IT Infrastructure:** Networking, system administration, home lab environments
+- **Linux:** Linux systems, command-line tools, server administration
+- **Programming:** Python, automation, problem-solving
+- **Databases:** SQL and relational database fundamentals
+- **Web Development:** HTML, CSS, JavaScript
+
+## Technologies & Tools
+
+- Linux
+- Python
+- SQL
+- Git & GitHub
+- HTML & CSS
+- VS Code
+- Pi-hole & Unbound
+
+## Featured Project
+
+- [HomeLab – Pi-hole & Unbound](https://github.com/milkovari/homelab-pihole-unbound)
+
+More projects will be added as I continue learning and building.
+
+## Currently Learning
+
+- Python programming and automation
+- Git and version control workflows
+- SQL and relational databases
+- Linux administration
+- Networking fundamentals
+
+## Connect With Me
+
+- LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/vekony-istvan-norbert)
+- GitHub: [milkovari](https://github.com/milkovari)
+
+---
+
+*Always learning, building, and improving.*
